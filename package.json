@@ -1,0 +1,9 @@
+{
+  "name": "express-mongodb-user-api",
+  "version": "0.0.1",
+  "main": "server.js",
+  "dependencies": {
+    "express": "^4.17.1",
+    "mongoose": "^5.6.0"
+  }
+}
